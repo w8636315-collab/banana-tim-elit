@@ -387,3 +387,4 @@ String authMessage(FirebaseAuthException e) {
       return e.message ?? 'Terjadi kesalahan autentikasi.';
   }
 }
+
